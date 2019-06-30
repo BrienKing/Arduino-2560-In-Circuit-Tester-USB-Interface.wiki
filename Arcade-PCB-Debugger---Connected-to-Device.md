@@ -1,1 +1,26 @@
-Place Holder
+When you are connected to the device, you can send raw commands directly to the device.  What ever you type in will be sent directly to the device with no modifications.  The raw results will then be returned to you.
+
+Every command there is a minimum of a 10ms delay allowing time for the device to respond.  This was done to improve the reliability of the communication with the device and should be taken into consideration when developing scripts.  The software sends the command, waits for 10ms to pass then checks for the response.
+
+* All responses will be returned in ASCII format.
+* All responses will return terminated with a ~.
+* All values returned will be in HEX format of 0xVV where VV is the hex value.
+* Large Responses may have CRLF embedded at certain points as this is necessary on the Arduino side to make sure all the data is sent correctly.  You should remove or ignore all CRLF from the response unless it's part of the actual response.
+
+All responses are the format of:
+
+`[Success|Warning|Error]:[result]`
+
+**Example:**
+
+Send command "V" for Version
+
+**Returns**
+
+Success:In-Circuit Tester USB Interface V1.0 A1~
+
+Send command "Fix My Board"
+
+**Returns**
+
+Error:Unknown Command: Fix My Board~
