@@ -2,6 +2,11 @@
 
 This is the documentation for the ICT USB Interface and the Windows Application that is used to communicate with it.
 
+## Primary Goal
+The primary goal here is to move as much of the test code off Arduino as possible.  The idea being is it's a lot easier to create a new script and run it from the client app then it is to create a new driver and upload it to Arduino.  Anything that requires a lot of speed and cannot realistically be done from the Client App should be made as generic as possible so that other test scripts can use it if possible.
+
+Another benefit to this approach is a lot of the details can be abstracted out making the scripts easier for novice programmers to write scripts and it makes the scripts more platform (6502 vs Z80, etc..) agnostic.  
+
 ## Getting it to Compile
 
 You'll need to download Paul Swan's Repository here:
