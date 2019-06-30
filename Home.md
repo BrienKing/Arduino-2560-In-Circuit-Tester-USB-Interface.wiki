@@ -19,5 +19,10 @@ In the Arduino IDE you'll need to add libraries to:
 
 (more to come as more CPU's are supported)
 
-Windows Software
+Currently Supported Commands can be found here: [[Available Commands|In-Circuit-Tester-USB-Interface-Commands]]
+
+
+For information on the Arcade PCB Debugger (Windows Software) see here:
+[[Arcade PCB Debugger|Arcade PCB Debugger]]
+
 (more to come)
