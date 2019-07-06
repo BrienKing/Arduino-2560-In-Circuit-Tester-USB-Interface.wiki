@@ -23,6 +23,18 @@ You will have access to 2 main objects in your script:
 ### Tester
 The tester object is the object that allows you to communicate with device used to debug your boards.  If this object is null then you are not connected to the device.
 
+Commands on the tester object:
+#### string SendCommand(string p_source, string p_command)
+#### string SetCpu(string p_cpuName)
+#### byte ReadMemory(int p_address)
+#### byte[] ReadMemory(int p_address, int p_length)
+#### string WriteMemory(int p_address, int p_value)
+#### string WriteMemory(int p_address, int p_length, int p_value)
+#### string WriteMemory(int p_address, int p_length, byte[] p_values)
+#### string VerifyMemory(int p_address, int p_length, int p_value)
+#### string CalculateCrc(int p_address, int p_length)
+#### string CalculateSha1(int p_address, int p_length)
+
 ### Project
 The project object is the project that your script is running from.  If this object is null then you are not running from a project.  Quick Scripts do not run from a project and should not try to access this object.
 
@@ -41,7 +53,7 @@ If you are executing multiple tests at one time, this will cause it to stop proc
 ```
 
 #### AskUser(string p_title, string p_message)
-This allows you to ask the user a Yes or No question.
+This allows you to ask the user a Yes or No question.  True means they answered Yes and false means they answered No.
 
 ```c#
     if (AskUser("Start Test", "Connect Either pin on J13 to Ground near N1.\nConnect Pin 15 (on J14) to Pin 1 of IC N1.\n\n  Pin 1 should be isolated.\n\nClick Yes when you're ready to begin testing.") == false)
@@ -119,6 +131,17 @@ This opens up the Memory Dump page (if it's not open) and then performs a memory
 ```c#
    DumpMemory(0, 1024, false);
 ```
+#### KeepProcessingTests()
+This checks to see if the User has clicked the "Stop Scripts" button.  If this returns a value of **false** then you should stop processing.  If you're doing a lot of work (say a loop) then you should add this check to give your scripts the ability to be canceled.
+
+```C#
+   if (KeepProcessingTests() == false)
+   {
+      AbortTests();
+      return;
+   }
+```
+
 
 #### LogMessage(string p_errorMessage)
 Logs a message in the Execution Log.
@@ -142,7 +165,7 @@ Logs an error code, a message and any extended information you want in the Execu
 ```
 
 #### PauseTest()
-This will pause the current test being run until the user presses F5 to continue the test or F6 to stop all tests.
+This will pause the current test being run until the user presses F5 to continue the test or F6 to stop all tests.  If this returns a value of **false** then you should stop processing.
 
 ```c#
    PauseTest();
