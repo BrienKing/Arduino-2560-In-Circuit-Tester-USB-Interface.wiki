@@ -4,7 +4,7 @@ Every command there is a minimum of a 10ms delay allowing time for the device to
 
 * All responses will be returned in ASCII format.
 * All responses will return terminated with a ~.
-* All values returned will be in HEX format of 0xVV where VV is the hex value.
+* All values returned will be in HEX format of 0xVV where VV is the hex value.  Some commands return HEX values without the 0x prefix to save on the amount of data returned.  For Example the Read Memory command returns the values as 2 byte HEX values such as 00FFA0... etc...
 * Large Responses may have CRLF embedded at certain points as this is necessary on the Arduino side to make sure all the data is sent correctly.  You should remove or ignore all CRLF from the response unless it's part of the actual response.
 
 All responses are the format of:
