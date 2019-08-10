@@ -6,7 +6,10 @@ The software has been designed to be script driven (in C#).  All tests are writt
 
 
 You can download it here:
-<link goes here>
+
+BETA 1
+
+http://forums.arcaderestoration.com/posts/m4283-BETA-Version-1
 
 ## Main Screen
 
