@@ -1,0 +1,56 @@
+Sample Script to test RAM:
+
+```C#
+void CheckRamSimple(int p_startAddress, int p_length)
+{
+    byte[] buffer = null;
+ 
+    Tester.WriteMemory(p_startAddress,p_length,00);
+    buffer = Tester.ReadMemory(p_startAddress, p_length);
+    if (VerifyMemoryRead(buffer, 0) == false)
+    {
+        DisplayMessage("RAM Test Failed!");
+        return;
+    }
+
+    Tester.WriteMemory(p_startAddress,p_length,255);
+    buffer = null;
+    buffer = Tester.ReadMemory(p_startAddress, p_length);
+    if (VerifyMemoryRead(buffer, 255) == false)
+    {
+        DisplayMessage("RAM Test Failed!");
+        return;
+    }
+
+    DisplayMessage("RAM Test Passed!");
+}
+
+private bool VerifyMemoryRead(byte[] p_buffer, byte p_value)
+{
+    int memIndex = 0;
+    bool passed = true;
+
+    if (p_buffer == null)
+    {
+        DisplayMessage("Could not read the RAM.");
+        AbortTests();
+        return false;
+    }
+    else
+    {
+        memIndex = 0;
+        foreach(byte mem in p_buffer)
+        {
+            if (mem != p_value)
+            {
+                LogMessage(string.Format("Memory Read Error at {0:x}/{0}.  Expected 0xFF found {1:x}", memIndex, mem)); 
+                passed = false;
+            }
+            
+            memIndex++;
+        }
+    }
+
+    return passed;
+}
+```
