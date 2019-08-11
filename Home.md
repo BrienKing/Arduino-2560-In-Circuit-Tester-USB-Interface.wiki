@@ -14,13 +14,16 @@ https://github.com/prswan/arduino-mega-ict
 
 You can then download the IctUsbInterface.ino file.
 
-In the Arduino IDE you'll need to add libraries to:
+In the Arduino IDE you'll need to add libraries:
 
 * \libraries\InCircuitTester
 * \libraries\C6502CCpu
 * \libraries\DFR_Key
 * \libraries\crc32
 * \libraries\MemoryFree
+* \libraries\CZ80Cpu
+* \libraries\CAY38910
+* \libraries\C6809ECpu
 
 (more to come as more CPU's are supported)
 
