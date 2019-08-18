@@ -9,3 +9,9 @@ Using the filter row on the grid you can search for specific hex values in a col
 If you save the memory dump, you can enter in what ever comments you want in the comments box and those will saved with the dumped memory.
 
 [[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Memory%20Dump.png]]
+
+In the Hightlight Bytes box you can enter 2 digit hex values that you want highlighted in the grid below it.  It will cycle through 4 colors.
+
+If you click on a cell in the grid it will show you what Address that byte is at and what it's hex, decimal and binary values are.
+
+Below that is the CRC32 and SHA1 calculations of the entire memory dump.
