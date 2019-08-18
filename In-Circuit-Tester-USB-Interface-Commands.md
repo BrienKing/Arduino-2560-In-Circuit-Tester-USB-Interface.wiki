@@ -46,7 +46,7 @@ Writes 0xff to the first 1K of memory starting at address 0.
 ### **vm:[address],[length],[value]**
 Verify Memory Command
 
-This will write the value to addresses and read it back to make sure the value was set correctly.
+This will write the value read it back to make sure the value was set correctly.
 
 **address** this is the address that you want to start writing at.  You can pass it in as either a decimal number or a hex number in the format of 0x<hex value>.
 
