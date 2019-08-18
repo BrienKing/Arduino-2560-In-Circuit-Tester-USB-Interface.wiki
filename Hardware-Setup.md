@@ -14,20 +14,4 @@ The above example is jumpered for the 6502 Processor
 
 The following table shows you which pins need to be jumpered to ground.
 
-CPU	GND Pin
-
-* 2650	pin 21
-* 6502	pins 1 & 21
-* 6701	pin 30
-* 6800	pins 1 & 21
-* 6801	pin 1
-* 6802	pins 1 & 21
-* 6809	pin 1
-* 8035	pin 20
-* 8080	pin 2
-* 8085	pin 20
-* INS8900	pin 30
-* T11	pin 8 & 20
-* V30	pin 20
-* Z80	pin 29
-
+[[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/jumper%20table.png]]
