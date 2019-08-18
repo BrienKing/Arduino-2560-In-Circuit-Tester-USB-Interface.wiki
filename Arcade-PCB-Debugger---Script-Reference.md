@@ -1,6 +1,6 @@
 This page will have commands that are specific to the Arcade PCB Debugger.
 
-Scripts are written in C# 5.0 and Compiled and Run at the time of the test.  I will be looking at supporting later versions of C#.  But for now it's limited to 5.0, which still will do everything you need, just without some of the nice features of the newer versions of c#.
+Scripts are written in C# 5.0 and Compiled and Run at the time of the test.  I will be looking at supporting later versions of C#.  But for now it's limited to 5.0, which will still do everything you need, just without some of the nice features of the newer versions of c#.
 
 All scripts should contain the minimum code:
 
@@ -61,6 +61,21 @@ This allows you to ask the user a Yes or No question.  True means they answered 
         return;
     }
 ```
+#### ConnectToTester(string p_cpu, string p_options)
+This will connect to the tester and set it's CPU to the value passed in, optionally passing in any options.  There is no harm in connecting multiple times.
+Valid CPUs are currently
+* Z80
+* 6502
+* 6809
+```c#
+   ConnectToTester("Z80", "");
+```
+#### DisconnectFromTester()
+This will disconnect from the tester.
+```c#
+   DisconnectFromTester();
+```
+
 #### DisplayAlertMessage(string p_message)
 This will display the message in small popup window in the lower right corner of your main monitor.  This is useful for displaying information that you don't want to be intrusive, but draws some attention to itself.
 ```c#
@@ -168,7 +183,11 @@ Logs an error code, a message and any extended information you want in the Execu
 This will pause the current test being run until the user presses F5 to continue the test or F6 to stop all tests.  If this returns a value of **false** then you should stop processing.
 
 ```c#
-   PauseTest();
+   if (PauseTest() == false)
+   {
+      AbortTests();
+      return;
+   }
 ```
 
 
