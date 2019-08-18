@@ -7,9 +7,9 @@ The software has been designed to be script driven (in C#).  All tests are writt
 
 You can download it here:
 
-BETA 1
+Version 1.0.0.1
 
-http://forums.arcaderestoration.com/posts/m4283-BETA-Version-1
+http://forums.arcaderestoration.com/posts/t706-Version-1-0-0-1-Released
 
 ## Main Screen
 
