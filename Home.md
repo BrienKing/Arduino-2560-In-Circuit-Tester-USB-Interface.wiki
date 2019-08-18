@@ -35,4 +35,4 @@ Currently Supported Commands can be found here: [[Available Commands|In-Circuit-
 For information on the Arcade PCB Debugger (Windows Software) see here:
 [[Arcade PCB Debugger|Arcade PCB Debugger]]
 
-Check out the [[Hardware Page | Hardware]] to make sure you have your hardware setup correctly before starting.
+Check out the [[Hardware Page | Hardware Setup]] to make sure you have your hardware setup correctly before starting.
