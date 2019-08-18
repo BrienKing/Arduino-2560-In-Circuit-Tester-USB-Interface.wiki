@@ -10,7 +10,7 @@ If you save the memory dump, you can enter in what ever comments you want in the
 
 [[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Memory%20Dump.png]]
 
-In the Hightlight Bytes box you can enter 2 digit hex values that you want highlighted in the grid below it.  It will cycle through 4 colors.
+In the Hightlight Bytes box you can enter 2 digit hex values that you want highlighted in the grid below it.  It will cycle through 4 colors.  Each value should be separated by a comma (,).
 
 If you click on a cell in the grid it will show you what Address that byte is at and what it's hex, decimal and binary values are.
 
