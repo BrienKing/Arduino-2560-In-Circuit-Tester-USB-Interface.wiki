@@ -24,3 +24,7 @@ Send command "Fix My Board"
 **Returns**
 
 Error:Unknown Command: Fix My Board~
+
+[[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Connected%20To%20Device.png]]
+
+Every command sent is kept in the history for the life of the application.  As soon as you close the application that history will go away.  You can go through the history and you can resend previous commands.
