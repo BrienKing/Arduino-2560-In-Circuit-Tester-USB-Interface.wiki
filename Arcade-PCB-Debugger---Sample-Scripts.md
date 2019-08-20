@@ -1,7 +1,7 @@
 Sample Script to test RAM:
 
 ```C#
-void CheckRamSimple(int p_startAddress, int p_length)
+bool CheckRamSimple(int p_startAddress, int p_length)
 {
     byte[] buffer = null;
  
@@ -10,7 +10,7 @@ void CheckRamSimple(int p_startAddress, int p_length)
     if (VerifyMemoryRead(buffer, 0) == false)
     {
         DisplayMessage("RAM Test Failed!");
-        return;
+        return false;
     }
 
     Tester.WriteMemory(p_startAddress,p_length,255);
@@ -19,10 +19,11 @@ void CheckRamSimple(int p_startAddress, int p_length)
     if (VerifyMemoryRead(buffer, 255) == false)
     {
         DisplayMessage("RAM Test Failed!");
-        return;
+        return false;
     }
 
     DisplayMessage("RAM Test Passed!");
+    return true;
 }
 
 private bool VerifyMemoryRead(byte[] p_buffer, byte p_value)
