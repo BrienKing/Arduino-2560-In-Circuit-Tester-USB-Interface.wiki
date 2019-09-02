@@ -15,3 +15,14 @@ In the Highlight Bytes box you can enter 2 digit hex values that you want highli
 If you click on a cell in the grid it will show you what Address that byte is at and what it's hex, decimal and binary values are.
 
 Below that is the CRC32 and SHA1 calculations of the entire memory dump.
+
+New in Version 1.1.0.2 is the ability to run Utilities against what has been dumped.  The Utilities are configured in the Settings under General.
+
+[[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Memory%20Dump%202.png]]
+
+Command Line Parameters
+{0} --list --addr:0x{1:x}
+
+Example using the YAZD Z80 Dissassembler found here https://github.com/toptensoftware/yazd/blob/master/yazd.md
+[[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Settings%20Utilities.png]]
+
