@@ -25,7 +25,9 @@ In the Arduino IDE you'll need to add libraries:
 * \libraries\CAY38910
 * \libraries\C6809ECpu
 
-(more to come as more CPU's are supported)
+Video on getting it to compile:
+
+https://www.youtube.com/watch?v=0vYs_Ps9toM
 
 ## More Information
 
