@@ -53,3 +53,6 @@ cpu:6502
 
 rm:0,1024
 ```
+
+[[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Connected%20To%20Device%203.png]]
+
