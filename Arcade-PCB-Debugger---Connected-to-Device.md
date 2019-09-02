@@ -28,3 +28,14 @@ Error:Unknown Command: Fix My Board~
 [[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Connected%20To%20Device.png]]
 
 Every command sent is kept in the history for the life of the application.  As soon as you close the application that history will go away.  You can go through the history and you can resend previous commands.
+
+New for Version 1.1.0.2 is the ability to create Command Scripts which is just basically a list of commands that you can send to the device.
+
+[[https://github.com/BrienKing/Arduino-2560-In-Circuit-Tester-USB-Interface/blob/master/Documentation/ScreenShots/Connected%20To%20Device%202.png]]
+
+All the commands work the same as the single command except it allows you to batch up commands.
+* Any line that starts with the pound sign (#) are ignored as a comment.
+* All blank lines are ignored
+* You can pause the sending of commands with the line @Pause
+
+You can load and save command scripts.
