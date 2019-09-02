@@ -39,3 +39,17 @@ All the commands work the same as the single command except it allows you to bat
 * You can pause the sending of commands with the line @Pause
 
 You can load and save command scripts.
+
+Example Command Script:
+
+```c#
+# Pound sign at the front is a comment and this won't be sent to the device.
+
+# Empty lines will also be ignored.
+cpu:6502
+
+# You can have it pause by using the @Pause command, it will show the "Continue" and "Stop" buttons.
+@Pause
+
+rm:0,1024
+```
